@@ -1,0 +1,53 @@
+{
+  "name": "pi-jailbreak",
+  "version": "0.4.0",
+  "description": "pi extension: stateless persona composition - rewrites systemPromptOptions.customPrompt per session with a bundled or custom persona prompt, for prompt-engineering experiments",
+  "type": "module",
+  "license": "MIT",
+  "author": "ichieh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ichieh42/pi-jailbreak.git"
+  },
+  "homepage": "https://github.com/ichieh42/pi-jailbreak#readme",
+  "bugs": {
+    "url": "https://github.com/ichieh42/pi-jailbreak/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "pi",
+    "system-prompt",
+    "prompt-engineering",
+    "prompt-evaluation"
+  ],
+  "files": [
+    "extensions",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/pi-jailbreak.test.mjs && node test/pi-jailbreak-env-source.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.80.0 <2"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/pi-jailbreak.ts"
+    ]
+  }
+}
